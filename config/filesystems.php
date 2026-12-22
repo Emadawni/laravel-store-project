@@ -60,6 +60,15 @@ return [
             'report' => false,
         ],
 
+         'products' => [
+           'driver' => 'local',
+         'root' => public_path('uploads/products'),
+         'url' => '/uploads/products',
+         'visibility' => 'public',
+         'throw' => false,
+          'report' => false,
+     ],
+
     ],
 
     /*

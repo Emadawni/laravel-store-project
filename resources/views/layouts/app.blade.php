@@ -29,15 +29,8 @@
                         <a class="nav-link" href="{{ route('orders.my') }}">طلباتي</a>
                     </li>
                     @if(auth()->user()->role === 'admin')
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle text-warning" href="#" role="button" data-bs-toggle="dropdown">
-                                لوحة التحكم
-                            </a>
-                            <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="{{ route('admin.categories.index') }}">الأقسام</a></li>
-                                <li><a class="dropdown-item" href="{{ route('admin.products.index') }}">المنتجات</a></li>
-                                <li><a class="dropdown-item" href="{{ route('admin.orders.index') }}">الطلبات</a></li>
-                            </ul>
+                        <li class="nav-item">
+                           <a class="nav-link text-warning" href="{{ url('/admin') }}">لوحة التحكم</a>
                         </li>
                     @endif
                 @endauth

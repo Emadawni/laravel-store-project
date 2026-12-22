@@ -32,10 +32,11 @@ Route::post('/logout', [AuthController::class, 'logout'])->middleware('auth')->n
 Route::get('/my-orders', [StoreController::class, 'myOrders'])->middleware('auth')->name('orders.my');
 
 // لوحة تحكم الأدمن
-Route::prefix('admin')->name('admin.')->middleware(['auth', 'admin'])->group(function () {
-    Route::resource('categories', CategoryController::class)->except(['show', 'create']);
-    Route::resource('products', ProductController::class)->except(['show']);
-    Route::get('/orders', [OrderController::class, 'index'])->name('orders.index');
-    Route::get('/orders/{order}', [OrderController::class, 'show'])->name('orders.show');
-    Route::patch('/orders/{order}/status', [OrderController::class, 'updateStatus'])->name('orders.status');
-});
+
+//Route::prefix('admin')->name('admin.')->middleware(['auth', 'admin'])->group(function () {
+  //  Route::resource('categories', CategoryController::class)->except(['show', 'create']);
+  //  Route::resource('products', ProductController::class)->except(['show']);
+   // Route::get('/orders', [OrderController::class, 'index'])->name('orders.index');
+   // Route::get('/orders/{order}', [OrderController::class, 'show'])->name('orders.show');
+  //  Route::patch('/orders/{order}/status', [OrderController::class, 'updateStatus'])->name('orders.status');
+//});
